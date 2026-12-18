@@ -1,0 +1,235 @@
+html {
+  background-color: #f4f1de;
+  color: #1c2541;
+}
+img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  align-items: center;
+}
+
+/* Style du aside */
+aside {
+  width: 300px;
+  height: 100%;
+  position: fixed;
+
+  background-color: #f4f1de;
+
+  border-radius: 20px;
+  border: 2px solid #1c2541;
+}
+aside figure {
+  display: flex;
+  justify-content: center;
+}
+aside img {
+  width: auto;
+  height: 150px;
+  object-fit: cover;
+  align-items: center;
+}
+
+aside h1,
+p {
+  text-align: center;
+  padding: 0 20px;
+}
+
+aside nav {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 20px;
+}
+aside nav a {
+  text-decoration: none;
+  color: #1c2541;
+  background-color: #f4f1de;
+  text-align: center;
+  width: 150px;
+  padding: 10px;
+  border: 2px solid #1c2541;
+}
+
+aside nav a:hover {
+  background-color: #1c2541;
+  color: white;
+}
+
+/* style du main */
+main {
+  margin-left: 350px;
+}
+
+section:not(#presentation, #nav) {
+  border: 2px solid #1c2541;
+  background-color: #f4f1de;
+  border-radius: 20px;
+  margin: 20px;
+  padding: 20px 40px;
+}
+
+section h2 {
+  width: 100%;
+  text-align: center;
+}
+
+/* style de la section a propos */
+#presentation {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: auto 60px 80px;
+  gap: 16px;
+  padding: 60px 120px;
+}
+
+.portrait {
+  border: 2px solid #1c2541;
+  background-color: #f4f1de;
+  border-radius: 20px;
+
+  grid-row: span 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.portrait img {
+  width: auto;
+  height: 280px;
+}
+
+.description {
+  border: 2px solid #1c2541;
+  background-color: #f4f1de;
+  border-radius: 20px;
+  padding: 20px;
+}
+.liens {
+  grid-column: 2;
+  grid-row: 2;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.liens a {
+  text-decoration: none;
+  color: #1c2541;
+  background-color: #f4f1de;
+  text-align: center;
+  width: 150px;
+  padding: 10px;
+  border: 2px solid #1c2541;
+}
+
+.liens a:hover {
+  background-color: #1c2541;
+  color: white;
+}
+
+.apercus-competence {
+  border: 2px solid #1c2541;
+  background-color: #f4f1de;
+  border-radius: 20px;
+
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 10px 0;
+}
+.apercus-competence figure {
+  margin: 0;
+  text-align: center;
+}
+.apercus-competence img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+/* Style de la section compétences */
+#competence {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  text-align: center;
+}
+
+#competence article {
+  width: 30%;
+}
+
+#competence img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+/* Style de la section projets */
+#projets {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+  gap: 20px;
+}
+
+#projets article {
+  width: 40%;
+  border: 1px solid #1c2541;
+  border-radius: 20px;
+  padding: 20px;
+}
+#projets img {
+  height: 250px;
+  object-fit: contain;
+  border: 2px solid #1c2541;
+}
+
+/* Style de la section formation et softskills */
+#soft-skills,
+#formation {
+  text-align: center;
+}
+
+#soft-skills,
+#formation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 40px;
+}
+
+/* Style de la section contact */
+#contact ul {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  align-items: center;
+  gap: 20px;
+  padding: 0;
+}
+
+#contact a {
+  display: block;
+  text-decoration: none;
+  color: #1c2541;
+  background-color: #f4f1de;
+  text-align: center;
+  width: 150px;
+  padding: 10px;
+  border: 2px solid #1c2541;
+}
+
+#contact a:hover {
+  background-color: #1c2541;
+  color: white;
+}
